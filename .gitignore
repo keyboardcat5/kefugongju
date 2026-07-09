@@ -1,0 +1,26 @@
+# Debug evidence and captured business data
+debug-artifacts/
+*.har
+*.network-request
+*.network-response
+*network-records*.json
+*probe*.json
+*probe*.md
+
+# Local runtime / logs
+*.log
+logs/
+tmp/
+temp/
+
+# Secrets / local-only config
+.env
+.env.*
+*.local.json
+*.secrets.json
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+
